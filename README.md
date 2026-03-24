@@ -71,3 +71,6 @@ rake release
 Copyright (c) 2011 Martin Wawrusch. See LICENSE for
 further details.
 
+## Links
+
+[![Hypercommit](https://img.shields.io/badge/Hypercommit-DB2475)](https://hypercommit.com/ruby-itunes-affiliate)
